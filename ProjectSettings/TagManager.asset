@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Enemy
+  - Tank
+  - Projectile
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 750304123
+    locked: 0
+  - name: Vegetation
+    uniqueID: 4138781279
+    locked: 0
+  - name: Gameplay
+    uniqueID: 2515206705
+    locked: 0
+  - name: Tank
+    uniqueID: 2843038657
+    locked: 0
+  - name: Enemy
+    uniqueID: 1798636567
+    locked: 0
+  - name: Projectile
+    uniqueID: 1609152471
+    locked: 0
+  m_RenderingLayers:
+  - Default
